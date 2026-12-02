@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morgan Court · 211 Madison Avenue Condominium</title>
+<meta name="description" content="Morgan Court, 211 Madison Avenue: a gated 32-storey condominium of forty residences in Midtown East, New York, with a private garden, reflecting pool and 24-hour doorman. The building from the film Sliver.">
+<meta name="keywords" content="Morgan Court, 211 Madison Avenue, Midtown East condominium, Madison Avenue condo, Sliver building, Manhattan luxury condominium">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Morgan Court · 211 Madison Avenue">
+<meta property="og:description" content="A gated condominium tower of forty residences on Madison Avenue in Midtown East, with a private garden and reflecting pool.">
+<meta property="og:image" content="images/view-dusk-east.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ApartmentComplex","name":"Morgan Court","description":"A 32-storey condominium of forty residences on Madison Avenue in Midtown East, Manhattan.","address":{"@type":"PostalAddress","streetAddress":"211 Madison Avenue","addressLocality":"New York","addressRegion":"NY","postalCode":"10016","addressCountry":"US"},"numberOfAccommodationUnits":40,"petsAllowed":true,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"24-hour doorman","value":true},{"@type":"LocationFeatureSpecification","name":"Private garden with reflecting pool","value":true},{"@type":"LocationFeatureSpecification","name":"Live-in resident manager","value":true}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE hushed, private, assured: a residence that does not need to shout
+   IDEA the engraved card of a private club, set in the building's own burgundy Norman brick and bronze gate
+   PICTURE Midtown at dusk from the upper floors, then the building's own photographs
+   COLOUR oxblood brick ground, warm white text, verdigris bronze accent from the gates, pale stone panels
+   TYPE Cormorant (engraved display) + Jost (quiet text)
+   LAYOUT full-bleed dusk scene with the name in its quiet sky corner; phone: name, then scene, then facts */
+:root{color-scheme:light dark;
+--brick:#5a1a20;--brick2:#3f1116;--night:#1f0b0f;
+--bg:light-dark(#f6f3ef,#170a0d);--panel:light-dark(#ffffff,#22121a);
+--ink:light-dark(#22161a,#f1e9e4);--soft:light-dark(#5e4c50,#c7b6b3);
+--line:light-dark(#ddd2cd,#3a242b);--bronze:light-dark(#3f7566,#8fc2b1);--gold:#d9b98a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:26px;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--brick2);color:#f3e7e2;border-bottom:1px solid #6e2a31}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;padding:12px max(5vw,16px);max-width:none}
+.mark{font:500 24px/1 Cormorant,Georgia,serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.mark svg{width:26px;height:26px}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;opacity:.85;padding:10px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.cta{border:1px solid var(--gold);color:var(--gold);padding:9px 18px;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.cta:hover{background:var(--gold);color:var(--brick2)}
+/* hero */
+.hero{position:relative;background:var(--night);color:#f6ece7;min-height:min(92svh,860px);display:grid}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:left bottom}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,7,10,.88),rgba(20,7,10,.45) 50%,rgba(20,7,10,.05))}
+.hero .credit{position:absolute;right:max(5vw,16px);bottom:12px;font-size:13px;color:#e8d8d2}
+.cimg{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;margin-bottom:16px}
+.cphoto{width:100%;height:auto;display:block}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.duo img{width:100%;height:auto;display:block}
+.uimg{max-width:none;width:calc(100% + 44px);margin:-22px -22px 10px;height:auto;display:block}
+.hero .txt{position:relative;align-self:start;padding:clamp(40px,8vw,110px) max(5vw,16px) 40px;max-width:600px}
+.hero h1{font-size:clamp(56px,8.5vw,112px);font-weight:400;line-height:.95}
+.hero .addr{font-size:18px;margin:18px 0 26px;color:#e3cfc8}
+.hero p.lede{font-size:19px;color:#efe1db;max-width:30ch}
+.facts{background:var(--brick);color:#f6ece7}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:28px 24px}
+.facts b{display:block;font:400 clamp(40px,5vw,60px)/1 Cormorant,Georgia,serif;color:#fff}
+.facts span{font-size:15px;color:#e6cfc9}
+/* sections */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.lead{font-size:21px;color:var(--ink)}
+.muted{color:var(--soft)}
+.timeline{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.timeline li{position:relative;padding:0 0 26px 28px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--bronze)}
+.timeline time{font:500 26px/1 Cormorant,Georgia,serif;color:var(--bronze);display:block;margin-bottom:4px;white-space:nowrap}
+.stone{background:var(--panel);border-block:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:40px}
+.card{border-top:1px solid var(--ink);padding-top:18px}
+.card svg{width:100%;height:150px;display:block;margin-bottom:16px}
+.card p{font-size:16px}
+.court{background:var(--brick2);color:#f3e7e2}
+.court .muted{color:#d6bfb9}
+.court .lead,.inq .lead{color:#fff}
+.court figure{margin:0}
+.court svg{width:100%;height:auto;display:block}
+.court figcaption{font-size:14px;color:#cdb3ad;margin-top:10px}
+.screen{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.reel{aspect-ratio:2.39/1;background:linear-gradient(#0d0608,#2a0f15);border:10px solid #0d0608;position:relative;display:grid;place-items:center;color:#f1e1da;text-align:center;padding:16px}
+.reel em{font:italic 400 clamp(36px,5vw,64px)/1 Cormorant,Georgia,serif;display:block}
+.reel small{font-size:14px;color:#c9aaa3}
+.note{font-size:14px;color:var(--soft);border-left:2px solid var(--bronze);padding-left:14px;margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--soft);font-size:14px}
+td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+th.n{text-align:right}
+.scroll{overflow-x:auto}
+.list{columns:2;column-gap:40px;padding-left:18px;margin:0}
+.list li{margin-bottom:8px;break-inside:avoid}
+.map{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:start}
+.map svg{width:100%;height:auto;display:block;background:var(--panel);border:1px solid var(--line)}
+.map svg text{font:400 13px Jost,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.near{list-style:none;margin:0;padding:0}
+.near li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.near span{white-space:nowrap;color:var(--soft)}
+.inq{background:var(--brick);color:#f6ece7}
+.inq .muted{color:#e2cbc5}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:15px}
+input,select,textarea{font:400 16px Jost,sans-serif;padding:12px 14px;min-height:48px;border:1px solid #b27b80;background:#fff;color:#22161a;border-radius:0}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.full{grid-column:1/-1}
+button{font:500 16px Jost,sans-serif;background:var(--gold);color:#2a0f15;border:0;padding:14px 28px;min-height:48px;cursor:pointer}
+button:hover{background:#ecd3ac}
+#done{display:none;font-size:18px;border:1px solid var(--gold);padding:18px}
+footer{background:var(--night);color:#cdb8b2;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:24px}
+footer b{display:block;color:#fff;font:500 22px Cormorant,Georgia,serif;margin-bottom:6px}
+.ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:26px}
+.gnav{display:flex;align-items:center;gap:14px;font-variant-numeric:tabular-nums;color:var(--soft)}
+.gnav button{width:48px;height:48px;padding:0;background:transparent;border:1px solid var(--ink);color:var(--ink);font-size:20px}
+.gnav button:hover{background:var(--ink);color:var(--bg)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;margin:0;display:grid;grid-template-columns:minmax(0,8fr) minmax(0,3fr);background:var(--brick2);color:#f3e7e2}
+.ph{position:relative;aspect-ratio:3/2;overflow:hidden;background:#2a0f15}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.slide figcaption{padding:clamp(20px,3vw,36px);display:flex;flex-direction:column;gap:10px}
+.slide h3{color:#fff}
+.slide p{font-size:16px;color:#e2cdc7;margin:0}
+.slot{margin-top:auto;font-size:13px;color:#cdb3ad;border:1px dashed #8a5a5f;padding:8px 10px}
+.slot code{color:#f0d7a8;overflow-wrap:anywhere}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:20px;margin-top:40px}
+.unit{background:var(--bg);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:8px}
+.unit h3{font-size:30px}
+.unit .spec{font-size:15px;color:var(--soft)}
+.unit ul{margin:4px 0 8px;padding-left:18px;font-size:15px}
+.unit .rec{margin-top:auto;font-size:15px;border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.unit .rec b{font-weight:500;white-space:nowrap}
+.unit a{font-size:15px;color:var(--bronze)}
+@media(max-width:900px){.slide{grid-template-columns:minmax(0,1fr)}}
+.draft{display:inline-block;margin-top:18px;font-size:14px;border:1px dashed var(--bronze);color:var(--bronze);padding:8px 12px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:28px 24px;margin-top:40px}
+.mem{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:start}
+.face{position:relative;width:72px;height:72px;border-radius:50%;background:var(--brick);color:#f3e7e2;display:grid;place-items:center;font:500 26px Cormorant,Georgia,serif;overflow:hidden}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mem h3{font-size:24px}
+.mem .role{font-size:14px;color:var(--bronze);margin:2px 0 6px}
+.mem p{font-size:15px;margin:0}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:28px 32px;margin-top:40px}
+.svc>div{border-top:1px solid var(--ink);padding-top:16px}
+.svc p{font-size:16px;margin:8px 0 0}
+.pcard{background:#fff;border:1px solid rgba(0,0,0,.08);padding:28px 28px 22px;position:relative}.pcard .pl{position:absolute;right:22px;top:12px;font:400 72px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);opacity:.55}.pcard h3{margin:0 0 6px}.pcard dl{margin:18px 0 0;display:grid;gap:0}.pcard dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid rgba(0,0,0,.08)}.pcard dt{color:#7a6a66;font-size:14px}.pcard dd{margin:0}
+.vid{position:relative;aspect-ratio:16/9;background:#14070a}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vslot{position:absolute;left:12px;bottom:12px;font-size:13px;background:rgba(20,7,10,.8);color:#f3e7e2;padding:6px 10px}
+.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:20px;margin-top:32px}
+.press a{display:flex;flex-direction:column;gap:8px;text-decoration:none;border-top:1px solid var(--ink);padding:16px 0}
+.press b{font:500 24px Cormorant,Georgia,serif}
+.press span{font-size:15px;color:var(--soft)}
+.press a:hover b{text-decoration:underline}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:28px;margin-top:36px}
+.pslot{position:relative;aspect-ratio:16/9;border:1px dashed var(--line);background:var(--panel);display:grid;place-items:center;margin-bottom:14px;color:var(--soft);font-size:14px}
+.pslot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.plans p{font-size:16px}
+.list2{margin:0;padding-left:20px}
+.list2 li{margin-bottom:14px}
+.list2 b{font-weight:500}
+@media(prefers-reduced-motion:no-preference){.lit{animation:glow 6s ease-in-out infinite alternate}}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+@media(max-width:900px){.two,.screen,.map{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ nav ul{display:none}
+ .hero{min-height:0;display:block}
+ .hero .scene{position:relative;height:300px}
+ .hero .shade{display:none}
+ .hero .txt{padding-bottom:8px}
+ form{grid-template-columns:minmax(0,1fr)}
+ .list{columns:1}
+ table{font-size:14px}th,td{padding:10px 6px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+ <div class="wrap">
+  <a class="mark" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 25V9a8 8 0 0 1 8-8h8v24" fill="none" stroke="#d9b98a" stroke-width="1.6"/><path d="M9 25V11a4 4 0 0 1 4-4h4v18" fill="none" stroke="#d9b98a" stroke-width="1.2"/></svg>Morgan Court</a>
+  <ul>
+   <li><a href="#board">Board</a></li>
+   <li><a href="#architecture">Architecture</a></li>
+   <li><a href="#courtyard">Courtyard</a></li>
+   <li><a href="#gallery">Gallery</a></li>
+   <li><a href="#plans">Plans</a></li>
+   <li><a href="#residences">Residences</a></li>
+   <li><a href="#neighborhood">Midtown East</a></li>
+   <li><a href="#press">Press</a></li>
+   <li><a href="#brokers">Brokers</a></li>
+  </ul>
+  <a class="cta" href="#inquire">Private inquiry</a>
+ </div>
+</nav>
+
+<header class="hero" id="top">
+ <img class="scene" src="images/view-dusk-east.jpg" alt="Midtown Manhattan at dusk, seen from the upper floors of Morgan Court">
+ <div class="shade"></div>
+ <div class="txt">
+  <h1>Morgan Court</h1>
+  <div class="addr">211 Madison Avenue, New York</div>
+  <p class="lede">Forty residences in a slender brick tower, behind a gated courtyard on the former grounds of J.P. Morgan's carriage house.</p>
+ </div>
+ <div class="credit">Photography courtesy Brown Harris Stevens</div>
+</header>
+
+<section class="facts band" aria-label="The building at a glance">
+ <div class="wrap">
+  <div><b>32</b><span>storeys above Madison Avenue</span></div>
+  <div><b>40</b><span>residences in all</span></div>
+  <div><b>2</b><span>homes to most floors</span></div>
+  <div><b>1984</b><span>year the tower opened</span></div>
+  <div><b>33 ft</b><span>wide, a true sliver tower</span></div>
+ </div>
+</section>
+
+<section class="band" id="board">
+ <div class="wrap">
+  <div class="two">
+   <div>
+    <h2>Board of Managers</h2>
+   </div>
+   <p class="lead">Morgan Court is a luxury condominium overseen by a Board of Managers drawn from investment banking, private equity, capital markets, real estate law, construction and healthcare. Elected by the owners, the Board works with the managing agent and resident manager to protect the building and its value.</p>
+  </div>
+  <div class="board" id="boardList"></div>
+ </div>
+</section>
+
+<section class="band stone" id="stewardship">
+ <div class="wrap two">
+  <div>
+   <h2>Stewardship</h2>
+   <p class="lead" style="margin-top:22px">An engaged, professionally experienced Board, working with the managing agent and resident manager to protect the building and its owners' investment.</p>
+  </div>
+  <ul class="list2">
+   <li><b>Facade restoration.</b> Local Law 11 work is under way to keep the custom Norman brick facade in excellent condition.</li>
+   <li><b>Fast decisions on sales and leases.</b> By Board resolution, every application is reviewed within seven working days. Morgan Court is a condominium, not a co-op, and the Board aims to make transfers easy.</li>
+   <li><b>Careful finances.</b> Monthly management reports to the Board, with close attention to reserves, collections and capital planning.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="history">
+ <div class="wrap two">
+  <div>
+   <h2>A site with a Morgan pedigree</h2>
+   <p class="lead" style="margin-top:22px">Morgan Court stands where J.P. Morgan once kept his carriage house, a few steps from the Morgan Library on East 36th Street.</p>
+   <p>The tower was developed by Mark Perlbinder of the Perlbinder family, a third generation of New York builders. Its foundation was finished just one day before a new zoning rule took effect that would have ruled out a tower of these proportions.</p>
+   <p class="muted">It rises some twenty storeys above its neighbours, which gives every residence above the lower floors open light and long views across Midtown.</p>
+  </div>
+  <ol class="timeline" aria-label="Timeline">
+   <li><time>1864</time>The Church of the Incarnation is built next door on Madison Avenue.</li>
+   <li><time>1906</time>The Morgan Library rises around the corner, built for J.P. Morgan's collection.</li>
+   <li><time>Early 1980s</time>Developer Mark Perlbinder commissions Liebman Liebman &amp; Associates for the former carriage house site at 211 Madison.</li>
+   <li><time>1983</time>The tower's foundation is completed, a day ahead of the zoning change that would have barred a tower of this shape.</li>
+   <li><time>1984</time>Morgan Court opens on Madison Avenue between 35th and 36th Streets.</li>
+   <li><time>1993</time>The building appears on screen in the thriller <i>Sliver</i>.</li>
+   <li><time>2000s</time>John Saladino's lobby and garden, and Robyn Karp's refurbished residences, set the building's interiors.</li>
+   <li><time>Today</time>A facade restoration under Local Law 11 keeps the custom Norman brick in fine condition.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="band stone" id="architecture">
+ <div class="wrap">
+  <h2>Architecture</h2>
+  <p class="lead" style="margin-top:22px">Designed by Liebman Liebman &amp; Associates, the tower takes its cue from a medieval keep: a burgundy tower of rare, custom made Norman brick with softly rounded corners.</p>
+  <div class="grid3">
+   <div class="card">
+    <img class="cimg" src="images/tower.jpg" alt="Morgan Court's ribbon windows and curved balconies seen from below" loading="lazy">
+    <h3>The curved corner</h3>
+    <p>Ribbon windows wrap the rounded southwest corner, so living rooms look both up Madison Avenue and across Midtown East.</p>
+   </div>
+   <div class="card">
+    <img class="cimg" src="images/entrance-facade.jpg" alt="The brick facade and curved balconies above the Madison Avenue entrance" loading="lazy">
+    <h3>Balconies</h3>
+    <p>Curved and interlocking balconies step down the east face, with a comb of balconies at the northeast corner.</p>
+   </div>
+   <div class="card">
+    <img class="cimg" src="images/lobby-lounge.jpg" alt="The lobby lounge opening onto the garden" loading="lazy">
+    <h3>Interiors by name</h3>
+    <p>The lobby, elevator hall and greenhouse garden were designed by John Saladino. Robyn Karp Interiors refurbished the residences.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band court" id="courtyard">
+ <div class="wrap two">
+  <figure>
+   <img class="cphoto" src="images/garden-pool.jpg" alt="The private garden and reflecting pool behind Morgan Court, beside the Church of the Incarnation" loading="lazy">
+   <figcaption>The private garden and reflecting pool, beside the brick walls of the Church of the Incarnation.</figcaption>
+   <div class="duo"><img src="images/entrance-court.jpg" alt="The cobblestone entrance court with Morgan Court plaques" loading="lazy"><img src="images/atrium.jpg" alt="The glass atrium seen from the garden" loading="lazy"></div>
+  </figure>
+  <div>
+   <h2>Behind the gates</h2>
+   <p class="lead" style="margin-top:22px">Few buildings in Manhattan make an arrival like this one.</p>
+   <p>Tall iron gates open from Madison Avenue onto a cobblestone courtyard. A 24-hour doorman keeps watch from a glass kiosk inside the gates, a concierge waits in the inner lobby, and a resident manager lives in the building.</p>
+   <p>Behind the lobby lies something very few Midtown towers can offer: a private landscaped garden with a reflecting pool, crossed by a stepping-stone bridge beneath a multi-paned glass atrium. It is a quiet green room in the middle of Manhattan.</p>
+   <ul class="list muted">
+    <li>24-hour doorman</li><li>Live-in resident manager</li><li>Gated cobblestone courtyard</li><li>Private garden and reflecting pool</li><li>Wine and resident storage</li><li>Pet friendly</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="life">
+ <div class="wrap">
+  <div class="two">
+   <h2>Life at Morgan Court</h2>
+   <p class="lead">A small building run like a private residence: forty homes, a staff that knows every resident by name, and a garden few in Midtown can match.</p>
+  </div>
+  <div class="svc">
+   <div><h3>24-hour doorman</h3><p>Attended around the clock from the glass gatehouse inside the iron gates.</p></div>
+   <div><h3>Resident manager</h3><p>A live-in resident manager oversees the building and its staff day to day.</p></div>
+   <div><h3>Concierge and deliveries</h3><p>A concierge in the inner lobby receives guests and deliveries, and building notices reach residents through an online resident portal.</p></div>
+   <div><h3>The garden</h3><p>A private landscaped garden with a reflecting pool and stepping-stone bridge, beneath the glass atrium.</p></div>
+   <div><h3>Storage</h3><p>Resident storage and wine storage on site.</p></div>
+   <div><h3>Pets welcome</h3><p>Cats and dogs are permitted, subject to the building's rules.</p></div>
+  </div>
+ </div>
+</section>
+
+
+<section class="band" id="film">
+ <div class="wrap screen">
+  <div class="reel" aria-hidden="true"><div><small>1993</small><em>Sliver</em><small>filmed in part at Morgan Court</small></div></div>
+  <div>
+   <h2>The building on screen</h2>
+   <p class="lead" style="margin-top:22px">Morgan Court was the real tower behind <i>Sliver</i>, the 1993 thriller starring Sharon Stone, William Baldwin and Tom Berenger.</p>
+   <p>The film gave the building a fictional address on East 38th Street, but the tower audiences saw was this one. Scenes were shot in the courtyard and in a residence and its balcony high in the tower. Its lobby was recreated on a soundstage in Los Angeles.</p>
+   <p><a class="cta" href="https://www.youtube.com/results?search_query=Sliver+1993+official+trailer" target="_blank" rel="noopener">Watch the 1993 trailer on YouTube</a></p>
+<p class="note" style="margin-top:18px">Sources: CityRealty, Crain's New York Business and On the Set of New York.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band stone" id="press">
+ <div class="wrap">
+  <h2>In the press</h2>
+  <div class="press">
+   <a href="https://www.crainsnewyork.com/who-owns-block/murray-hill-condo-cinematic-past-reveals-its-final-sponsor-units/" target="_blank" rel="noopener"><b>Crain's New York Business</b><span>On the building's cinematic past, its role in zoning history, and the sale of its final sponsor residences.</span></a>
+   <a href="https://www.cityrealty.com/nyc/murray-hill/morgan-court-211-madison-avenue/review/7562" target="_blank" rel="noopener"><b>CityRealty</b><span>Carter Horsley's review of the tower, its gatehouse entrance, garden atrium and burgundy brick design.</span></a>
+   <a href="https://www.newyorkitecture.com/morgan-court/" target="_blank" rel="noopener"><b>New York Architecture</b><span>Profile of the 33-foot-wide postmodern tower and the foundation finished a day ahead of the zoning change.</span></a>
+   <a href="https://onthesetofnewyork.com/10052020.html" target="_blank" rel="noopener"><b>On the Set of New York</b><span>How the courtyard and a high-floor residence became the setting for <i>Sliver</i>.</span></a>
+   <a href="https://en.wikipedia.org/wiki/Sliver_(film)" target="_blank" rel="noopener"><b>Wikipedia: <i>Sliver</i> (1993)</b><span>Notes Morgan Court at 211 Madison Avenue as the real building used in the film.</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="gallery">
+ <div class="wrap">
+  <div class="ghead">
+   <h2>A look inside</h2>
+   <div class="gnav"><button type="button" id="prev" aria-label="Previous slide">&#8592;</button><span id="count" aria-live="polite">1 / 22</span><button type="button" id="next" aria-label="Next slide">&#8594;</button></div>
+  </div>
+  <div class="slides" id="slides" tabindex="0" aria-label="Gallery of Morgan Court"></div>
+  <p class="note">Photography courtesy Brown Harris Stevens.</p>
+ </div>
+</section>
+
+<section class="band stone" id="residences">
+ <div class="wrap">
+  <div class="two">
+   <div>
+    <h2>The residences</h2>
+    <p class="lead" style="margin-top:22px">With about two homes to a floor, residences share few walls and open to light on two or three sides.</p>
+   </div>
+   <div>
+    <p>Homes range from generous one bedrooms to high-floor duplexes of more than 2,000 square feet, several with private balconies, interior staircases and even a private elevator between floors. Recent renovations bring Wolf and Viking ranges, Sub-Zero and Miele appliances, quartzite and Caesarstone counters, and walnut or oak floors.</p>
+    <p class="muted">Availability changes. Ask us about residences now offered or coming to market.</p>
+   </div>
+  </div>
+  <div class="units" id="units"></div>
+  <p class="note">Details as published in past listings on StreetEasy and Highline Residential; each home's layout may have changed since. Photography courtesy Brown Harris Stevens.</p>
+ </div>
+</section>
+
+<section class="band" id="plans">
+ <div class="wrap">
+  <div class="two">
+   <h2>Floor plans</h2>
+   <p class="lead">Two residences to most floors: the A and B lines. One bedrooms on the lower floors give way to duplexes above, where the views open across Midtown.</p>
+  </div>
+  <div class="plans">
+   <article class="pcard"><div class="pl">A</div><h3>The A line</h3><p class="muted">Corner residences open to the south, east and north.</p>
+    <dl><div><dt>Lower floors</dt><dd>One bedroom, about 1,095 sq ft</dd></div><div><dt>Upper floors</dt><dd>Duplex, about 2,321 sq ft</dd></div><div><dt>Exposures</dt><dd>South, east and north</dd></div><div><dt>Outdoor</dt><dd>Private balconies on the duplexes</dd></div></dl></article>
+   <article class="pcard"><div class="pl">B</div><h3>The B line</h3><p class="muted">Residences with open views to the west, south and north.</p>
+    <dl><div><dt>Lower floors</dt><dd>One bedroom, about 1,077 sq ft</dd></div><div><dt>Upper floors</dt><dd>Duplex, about 2,000 to 2,200 sq ft</dd></div><div><dt>Exposures</dt><dd>West, south and north</dd></div><div><dt>Layout</dt><dd>Two residences per floor</dd></div></dl></article>
+  </div>
+  <p class="note">Sizes as published in past listings. Plans available on request.</p>
+ </div>
+</section>
+
+<section class="band" id="neighborhood">
+ <div class="wrap map">
+  <svg viewBox="0 0 640 500" role="img" aria-label="Map of Morgan Court and Midtown East landmarks from 34th to 43rd Street">
+   <g stroke="var(--line)" stroke-width="10"><path d="M120 0v500M270 0v500M420 0v500M570 0v500"/></g>
+   <g stroke="var(--line)" stroke-width="4"><path d="M0 60h640M0 105h640M0 150h640M0 195h640M0 240h640M0 285h640M0 330h640M0 375h640M0 420h640M0 465h640"/></g>
+   <g fill="var(--bronze)" opacity=".35"><rect x="430" y="8" width="130" height="46"/><rect x="280" y="8" width="60" height="46"/><rect x="580" y="62" width="50" height="40"/><rect x="40" y="62" width="74" height="84"/><rect x="280" y="290" width="70" height="36"/></g>
+   <g fill="var(--soft)" opacity=".35"><rect x="280" y="356" width="30" height="16"/><rect x="50" y="425" width="64" height="40"/><rect x="0" y="62" width="34" height="84"/></g>
+   <text x="436" y="36">Grand Central</text><text x="284" y="28">One</text><text x="284" y="44">Vanderbilt</text>
+   <text x="580" y="122">Chrysler</text><text x="44" y="108">Public</text><text x="44" y="124">Library</text>
+   <text x="356" y="304">Morgan Library</text><text x="356" y="320">&amp; Museum</text>
+   <text x="318" y="370">Church of the Incarnation</text><text x="40" y="488">Empire State</text>
+   <g font-size="12"><text x="4" y="56">E 42nd</text><text x="4" y="236">E 38th</text><text x="4" y="371">E 35th</text><text x="4" y="416">E 34th</text>
+   <text x="126" y="496">Fifth</text><text x="276" y="496">Madison</text><text x="426" y="496">Park</text><text x="576" y="496">Lexington</text></g>
+   <circle cx="282" cy="340" r="12" fill="#5a1a20" stroke="var(--gold)" stroke-width="3"/>
+   <text x="158" y="345">Morgan Court</text>
+  </svg>
+  <div>
+   <h2>Midtown East, on Madison</h2>
+   <p style="margin-top:22px">Morgan Court sits at the heart of Midtown East, on one of the most graceful stretches of Madison Avenue. The Morgan Library and a nineteenth century church are its neighbours, and the great landmarks of the East Side are a short walk up the avenue: Grand Central Terminal, One Vanderbilt and its SUMMIT observatory, and the Chrysler Building.</p>
+   <p>Grand Central puts Metro-North, the Long Island Rail Road and five subway lines within a ten minute walk. Bryant Park and the New York Public Library are just to the west, and the restaurants and clubs of the East Forties are close at hand.</p>
+   <ul class="near">
+    <li>The Morgan Library &amp; Museum <span>2 min walk</span></li>
+    <li>Church of the Incarnation <span>next door</span></li>
+    <li>Empire State Building <span>5 min walk</span></li>
+    <li>New York Public Library and Bryant Park <span>8 min walk</span></li>
+    <li>Grand Central Terminal and One Vanderbilt <span>10 min walk</span></li>
+    <li>Chrysler Building <span>12 min walk</span></li>
+   </ul>
+   <p class="note">Approximate walking times.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band stone" id="brokers">
+ <div class="wrap two">
+  <div>
+   <h2>For brokers</h2>
+   <p class="lead" style="margin-top:22px">We welcome cooperating brokers and make the process simple.</p>
+  </div>
+  <ul class="list2">
+   <li><b>Condominium ownership.</b> Morgan Court is a condominium, and purchase and lease applications are reviewed by the Board by email.</li>
+   <li><b>Seven working day review.</b> Applications are circulated to the Board promptly and decided within seven working days.</li>
+   <li><b>Showings by appointment.</b> Use the form below and choose "Broker" to arrange access, request floor plans or the application package.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band inq" id="inquire">
+ <div class="wrap two">
+  <div>
+   <h2>Private showings</h2>
+   <p class="lead" style="margin-top:22px">Viewings are by appointment only.</p>
+   <p class="muted">Tell us a little about what you are looking for and we will be in touch personally, in confidence.</p>
+   <p class="muted">Requests go directly to <a href="mailto:ardi.sh@gmail.com" style="color:inherit">ardi.sh@gmail.com</a>.</p>
+  </div>
+  <div>
+   <form id="f" name="private-showing" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
+    <input type="hidden" name="form-name" value="private-showing"><p hidden><label>Leave empty<input name="company"></label></p>
+    <label>Name<input id="nm" name="name" autocomplete="name" required></label>
+    <label>Email<input id="em" name="email" type="email" autocomplete="email" required></label>
+    <label>I am a<select id="role" name="role"><option>Buyer</option><option>Broker</option><option>Renter</option><option>Owner</option></select></label>
+    <label>Preferred date<input id="dt" name="date" type="date"></label>
+    <label>Interest<select id="in" name="interest"><option>Purchase</option><option>Lease</option><option>Selling a residence</option><option>General</option></select></label>
+    <label>Size<select id="sz" name="size"><option>One bedroom</option><option>Two bedroom duplex</option><option>Larger home</option><option>Open</option></select></label>
+    <label class="full">Message<textarea id="ms" name="message" rows="4"></textarea></label>
+    <div class="full"><button type="submit">Request a private viewing</button></div>
+   </form>
+   <div id="done" role="status"></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <div><b>Morgan Court</b>211 Madison Avenue<br>New York, NY 10016</div>
+  <div><b>Location</b>Madison Avenue between East 35th and East 36th Streets, Midtown East</div>
+  <div><b>Visits</b>By appointment.<br><a href="#inquire">Make a private inquiry</a></div>
+ </div>
+</footer>
+
+<script>
+{
+ const NS='http://www.w3.org/2000/svg';
+ const add=(g,tag,a)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);g.appendChild(e);return e};
+ let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+ const SL=[
+  ['entrance-court','The entrance court','Bronze-canopied gates open onto a cobblestone court off Madison Avenue.'],
+  ['entrance-facade','On Madison Avenue','Burgundy Norman brick and curved balconies rise above the gatehouse.'],
+  ['tower','The tower','Ribbon windows and stacked balconies, 32 storeys up.'],
+  ['lobby-lounge','The lobby lounge','The attended lobby opens straight onto the garden through steel-framed glass.'],
+  ['atrium','The glass atrium','The multi-paned atrium seen from the garden.'],
+  ['garden-pool','The garden and reflecting pool','A private landscaped garden, rare in Midtown, beside the Church of the Incarnation.'],
+  ['garden-room','The garden room','Seating under the glass, looking out over the reflecting pool.'],
+  ['atrium-night','The atrium at night','Lit from within after dark.'],
+  ['26b-living','Residence 26B: living room','A corner living room wrapped in windows, high above Midtown East.'],
+  ['26b-living-2','Residence 26B: living room','Open views north and west across Midtown.'],
+  ['26b-dining','Residence 26B: dining','The dining room beside the open kitchen, with skyline views.'],
+  ['26b-living-dining','Residence 26B: living and dining','One continuous space under the curved window wall.'],
+  ['26b-stair','Residence 26B: the spiral stair','A sculptural spiral stair joins the two floors of the duplex.'],
+  ['26b-primary','Residence 26B: primary bedroom','A calm primary suite with built-in wardrobes.'],
+  ['26b-bedroom','Residence 26B: bedroom','Bedrooms on the upper floor, open to city light.'],
+  ['26b-bedroom-2','Residence 26B: bedroom','Corner windows frame Midtown.'],
+  ['26b-bedroom-3','Residence 26B: bedroom','A view straight to the Chrysler Building.'],
+  ['26b-bath','Residence 26B: bath','Book-matched marble and a window onto the skyline.'],
+  ['26b-bath-2','Residence 26B: bath','A soaking tub with the Chrysler Building in view.'],
+  ['26b-gym','Residence 26B: fitness nook','A mirrored space for a home workout.'],
+  ['view-dusk-north','The view at dusk','Looking north toward the Chrysler Building from Residence 26B.'],
+  ['view-dusk-east','Midtown at dusk','The city from the upper floors of Morgan Court.']
+ ];
+ const sl=document.getElementById('slides');
+ sl.innerHTML=SL.map(([f,h,p],i)=>`<figure class="slide" aria-label="Slide ${i+1} of ${SL.length}"><div class="ph"><img src="images/${f}.jpg" alt="${h}" loading="${i<2?'eager':'lazy'}"></div><figcaption><h3>${h}</h3><p>${p}</p></figcaption></figure>`).join('');
+ const cnt=document.getElementById('count');let cur=0;
+ const go=n=>{cur=(n+SL.length)%SL.length;sl.scrollTo({left:sl.children[cur].offsetLeft-sl.offsetLeft,behavior:'smooth'})};
+ document.getElementById('prev').addEventListener('click',()=>go(cur-1));
+ document.getElementById('next').addEventListener('click',()=>go(cur+1));
+ sl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+ sl.addEventListener('scroll',()=>{cur=Math.round(sl.scrollLeft/sl.clientWidth);cnt.textContent=(cur+1)+' / '+SL.length},{passive:true});
+ const U=[
+ {n:'26B',t:'Three bedroom duplex',img:'26b-living',sp:'3 bedrooms · 3 baths · about 2,200 sq ft',l:['High-floor duplex joined by a sculptural spiral stair','Marble baths, built-in wardrobes and a fitness nook','Views to the Chrysler and Empire State Buildings'],r:['High floor','Gallery above'],u:'#gallery'},
+ {n:'22A',t:'Two bedroom duplex',sp:'2 bedrooms · 2.5 baths · 2,321 sq ft',l:['Two levels high above Madison Avenue','South, east and north exposures','Private balcony, washer and dryer'],r:['High floor','Balcony'],u:'https://streeteasy.com/building/morgan-court/22a'},
+ {n:'16A',t:'Loft-like duplex',sp:'3 bedrooms · 2.5 baths · 2,321 sq ft',l:['30 by 30 foot entertaining room on the upper floor','Circular stair to the private quarters','Miele and Sub-Zero kitchen, views south over the church steeple'],r:['Renovated duplex','Southern views'],u:'https://streeteasy.com/property/808023-morgan-court-16a'},
+ {n:'16B',t:'Duplex with private elevator',sp:'2 bedrooms + office · 2.5 baths · 2,010 sq ft',l:['30 foot wide living room, views west, south and north','Interior private elevator between floors','Wolf range, Sub-Zero, quartzite counters, walnut floors'],r:['Renovated duplex','Private elevator'],u:'https://www.hlres.com/listings/1874172/sale-murray-hill'}
+ ];
+ document.getElementById('units').innerHTML=U.map(d=>`<article class="unit">${d.img?`<img class="uimg" src="images/${d.img}.jpg" alt="Residence ${d.n} living room" loading="lazy">`:''}<div class="spec">Residence ${d.n}</div><h3>${d.t}</h3><div class="spec">${d.sp}</div><ul>${d.l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="rec"><span>${d.r[0]}</span><b>${d.r[1]}</b></div><a href="${d.u}"${d.u[0]=='#'?'':' target="_blank" rel="noopener"'}>${d.u[0]=='#'?'View the photographs':'See photos of '+d.n}</a></article>`).join('');
+ const B=[
+  ['ardi-shita','Ardi Shita','President','Ardi serves as President of the Board of Managers. He is Chief Executive Officer of Rothswell and a Managing Director in Investment Banking at Oberon Securities, and has advised on transactions totaling more than \$3 billion. He previously led Eagle Capital as President and CEO and served as Chairman of Credins Bank. He holds an MBA from NYU Stern and an LL.M. from Karl Franzens University in Graz.'],
+  ['jay-plourde','Jay Plourde','Treasurer','The Board\'s Treasurer for more than fifteen years and a resident since 1997. Jay has three decades of leadership in investment management and capital markets, including as Chief Executive Officer of CLSA Americas and Managing Director and Head of Asian Equities Americas at Credit Suisse First Boston. He has served on the boards of Crédit Agricole CIB\'s U.S. banking subsidiary and Covenant Bancshares.'],
+  ['hassan-bajwa','Hassan Bajwa','Vice President','President of Bayport Construction Corp, Hassan has more than 25 years in the construction industry and has grown Bayport to over 400 employees, with projects across New York, New Jersey and Pennsylvania. He has also been active in real estate development for over a decade.'],
+  ['tim-cohen','Timothy Cohen','Board member','Tim began his career as an investment banker at Bank of America, then moved into neighborhood management as Deputy Director of the Flatiron/NoMad Partnership, and now works with the organization that stewards Gramercy Park. A University of Virginia graduate, summa cum laude, he grew up at Morgan Court.'],
+  ['lior-aldad','Lior Aldad, Esq.','Board member','Founder of Aldad &amp; Associates, P.C., Lior has practiced real estate law in New York since 1996 and has been named a Super Lawyers top-rated real estate attorney. He is the author of The Deal: An Essential Guide for Real Estate Transactions in New York City.'],
+  ['kevin-mazula','Kevin Mazula','Board member','A long-standing member of the Board, Kevin is the former Chief Executive Officer of RM2 International and has chaired the Reusable Packaging Association. Earlier he held senior roles at Xerox and Jabil. He studied at MIT and holds an MBA from the Wharton School.'],
+  ['hadi-abillama','Hadi Abillama','Board member','Hadi is Assistant Director of Ambulatory Access at NYU Langone Health.'],
+  ['bertrand-villon','Bertrand Villon','Board member','Bertrand is a Managing Director in Private Equity Direct Investments at CDPQ (Caisse de dépôt et placement du Québec), and previously worked at Rothschild &amp; Co.']
+ ];
+ document.getElementById('boardList').innerHTML=B.map(([f,n,r,b])=>`<article class="mem"><div class="face">${n.split(' ').map(w=>w[0]).slice(0,2).join('')}<img src="images/board/${f}.jpg" alt="${n}" onerror="this.remove()"></div><div><h3>${n}</h3><div class="role">${r}</div><p>${b}</p></div></article>`).join('');
+
+ const f=document.getElementById('f'),done=document.getElementById('done');
+ f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const nm=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim();
+  if(!nm||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){done.style.display='block';done.textContent='Please add your name and a valid email address.';return}
+  const v=id=>document.getElementById(id).value.trim();
+  const body=['Name: '+nm,'Email: '+em,'I am a: '+v('role'),'Preferred date: '+(v('dt')||'Flexible'),'Interest: '+v('in'),'Size: '+v('sz'),'','Message:',v('ms')].join('\n');
+  const href='mailto:ardi.sh@gmail.com?subject='+encodeURIComponent('Private showing request: '+nm)+'&body='+encodeURIComponent(body);
+  const thanks=()=>{f.style.display='none';done.style.display='block';done.textContent='Thank you, '+nm+'. Your request has been received and we will be in touch personally.'};
+  const fallback=()=>{f.style.display='none';done.style.display='block';done.innerHTML='';const t=document.createElement('p');t.textContent='Thank you, '+nm+'. Please send your request by email to ardi.sh@gmail.com.';const a=document.createElement('a');a.className='cta';a.href=href;a.textContent='Send the request by email';done.append(t,a)};
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(r=>r.ok?thanks():fallback()).catch(fallback);
+ });
+}
+</script>
+</body>
+</html>
